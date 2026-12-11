@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t">
+<title id="t">A large-format printer producing a colour proof</title>
+<defs>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1b1f2a" flood-opacity=".18"/></filter>
+<filter id="sm" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1b1f2a" flood-opacity=".16"/></filter>
+</defs>
+<rect width="800" height="600" fill="#eef0f3"/>
+
+<ellipse cx="400" cy="548" rx="300" ry="20" fill="#1b1f2a" opacity=".10"/>
+<g filter="url(#sh)">
+  <rect x="110" y="150" width="580" height="214" rx="26" fill="#2b2f3a" />
+  <rect x="110" y="150" width="580" height="70" rx="26" fill="#3a3f4c" />
+  <rect x="110" y="190" width="580" height="30" rx="0" fill="#3a3f4c" />
+  <rect x="150" y="300" width="500" height="18" rx="9" fill="#14161b" />
+  <circle cx="168" cy="188" r="9" fill="#00a9e0"/><circle cx="200" cy="188" r="9" fill="#e6007e"/>
+  <circle cx="232" cy="188" r="9" fill="#ffd21f"/><circle cx="264" cy="188" r="9" fill="#ffffff"/>
+  <rect x="560" y="176" width="90" height="24" rx="6" fill="#14161b" />
+  <rect x="570" y="184" width="40" height="8" rx="4" fill="#5a6070" />
+</g>
+<g>
+  <path d="M190 312 H610 L650 520 H150 Z" fill="#ffffff" filter="url(#sh)"/>
+  <path d="M190 312 H610 L618 352 H182 Z" fill="#000" opacity=".06"/>
+  <rect x="222" y="392" width="76" height="34" rx="0" fill="#00a9e0" />
+  <rect x="300" y="392" width="76" height="34" rx="0" fill="#e6007e" />
+  <rect x="378" y="392" width="76" height="34" rx="0" fill="#ffd21f" />
+  <rect x="456" y="392" width="76" height="34" rx="0" fill="#16181d" />
+  <rect x="222" y="444" width="310.0" height="7" rx="3.5" fill="#c9ced6"/><rect x="222" y="458" width="217.0" height="7" rx="3.5" fill="#c9ced6"/>
+  <g stroke="#16181d" stroke-width="3" fill="none"><circle cx="578" cy="410" r="18"/><path d="M578 384 V436 M552 410 H604"/></g>
+</g>
+</svg>

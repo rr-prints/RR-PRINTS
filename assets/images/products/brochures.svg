@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t">
+<title id="t">Tri-fold brochure</title>
+<defs>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1b1f2a" flood-opacity=".18"/></filter>
+<filter id="sm" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1b1f2a" flood-opacity=".16"/></filter>
+</defs>
+<rect width="800" height="600" fill="#eef0f3"/>
+
+<defs>
+  <linearGradient id="fold" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+  <linearGradient id="fold2" x1="1" x2="0"><stop offset="0" stop-color="#000" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+</defs>
+<g filter="url(#sh)"><rect x="140" y="120" width="520" height="350" rx="6" fill="#ffffff" /></g>
+<g>
+  <rect x="313" y="120" width="174" height="350" rx="0" fill="#e6007e" />
+  <circle cx="400" cy="250" r="54" fill="none" stroke="#fff" stroke-width="10" opacity=".95"/>
+  <circle cx="400" cy="250" r="22" fill="#fff"/>
+  <rect x="344" y="360" width="112" height="14" rx="7" fill="#fff" />
+  <rect x="344" y="390" width="112.0" height="6.5" rx="3.25" fill="#ff7fbf"/><rect x="344" y="405" width="112.0" height="6.5" rx="3.25" fill="#ff7fbf"/><rect x="344" y="420" width="67.2" height="6.5" rx="3.25" fill="#ff7fbf"/>
+  <rect x="166" y="150" width="120" height="16" rx="8" fill="#16181d" />
+  <rect x="166" y="176" width="84" height="16" rx="8" fill="#16181d" />
+  <rect x="166" y="216" width="120.0" height="7" rx="3.5" fill="#c9ced6"/><rect x="166" y="233" width="120.0" height="7" rx="3.5" fill="#c9ced6"/><rect x="166" y="250" width="120.0" height="7" rx="3.5" fill="#c9ced6"/><rect x="166" y="267" width="120.0" height="7" rx="3.5" fill="#c9ced6"/><rect x="166" y="284" width="120.0" height="7" rx="3.5" fill="#c9ced6"/><rect x="166" y="301" width="120.0" height="7" rx="3.5" fill="#c9ced6"/><rect x="166" y="318" width="72.0" height="7" rx="3.5" fill="#c9ced6"/>
+  <circle cx="190" cy="410" r="14" fill="#00a9e0"/>
+  <rect x="514" y="150" width="120" height="120" rx="6" fill="#16181d" />
+  <circle cx="574" cy="196" r="22" fill="#ffd21f"/>
+  <path d="M514 270 L554 222 L584 252 L604 232 L634 270 Z" fill="#00a9e0"/>
+  <rect x="514" y="296" width="100" height="14" rx="7" fill="#16181d" />
+  <rect x="514" y="326" width="120.0" height="7" rx="3.5" fill="#c9ced6"/><rect x="514" y="342" width="120.0" height="7" rx="3.5" fill="#c9ced6"/><rect x="514" y="358" width="120.0" height="7" rx="3.5" fill="#c9ced6"/><rect x="514" y="374" width="72.0" height="7" rx="3.5" fill="#c9ced6"/>
+  <rect x="514" y="412" width="70" height="20" rx="10" fill="#e6007e" />
+  <rect x="313" y="120" width="16" height="350" fill="url(#fold)"/>
+  <rect x="471" y="120" width="16" height="350" fill="url(#fold2)"/>
+  <rect x="297" y="120" width="16" height="350" fill="url(#fold2)"/>
+  <rect x="487" y="120" width="16" height="350" fill="url(#fold)"/>
+</g>
+</svg>
